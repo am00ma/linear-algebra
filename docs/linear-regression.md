@@ -40,8 +40,8 @@ Case 1: One point
 | --- | --- |
 | 0   | 0   |
 
-- $m = $ ?
-- $c = $ ?
+- $m =$ ?
+- $c =$ ?
 
 Case 2: Two points
 
@@ -50,8 +50,8 @@ Case 2: Two points
 | 0   | 0   |
 | 1   | 1   |
 
-- $m = $ ?
-- $c = $ ?
+- $m =$ ?
+- $c =$ ?
 
 Case 3: Two points
 
@@ -60,8 +60,8 @@ Case 3: Two points
 | 0   | 0   |
 | 1   | -1  |
 
-- $m = $ ?
-- $c = $ ?
+- $m =$ ?
+- $c =$ ?
 
 Case 4: Three points
 
@@ -71,8 +71,8 @@ Case 4: Three points
 | 1   | 1   |
 | 2   | 2   |
 
-- $m = $ ?
-- $c = $ ?
+- $m =$ ?
+- $c =$ ?
 
 Case 4: Three points
 
@@ -82,8 +82,8 @@ Case 4: Three points
 | 1   | 1   |
 | 2   | 1   |
 
-- $m = $ ?
-- $c = $ ?
+- $m =$ ?
+- $c =$ ?
 
 - Which is the best line?
 
@@ -159,8 +159,7 @@ Gives us error of 0, so...
 
 Paraphrased from [scipy source](https://github.com/scipy/scipy/blob/v1.16.2/scipy/stats/_stats_py.py#L10658-L10833)
 
-```python
-
+```python hl_lines="17"
 def linregress(x, y):
 
     if x.size == 0 or y.size == 0:
@@ -181,7 +180,6 @@ def linregress(x, y):
 
     slope = ssxym / ssxm
     intercept = ymean - slope*xmean
-
 ```
 
 One can write an entire book about covariance matrices, so this is a nuanced topic.

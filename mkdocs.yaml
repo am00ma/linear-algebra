@@ -1,0 +1,41 @@
+site_name: linear-algebra
+dev_addr: "127.0.0.1:5555"
+
+docs_dir: docs
+site_dir: site
+
+extra_css:
+  - style.css
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+theme:
+  name: material
+  features:
+    - content.code.copy
+    - content.code.select
+    - content.code.annotate # (1)!
+
+nav:
+  - Home: "index.md"
+  - Linear Albegra: "linear-algebra.md"
+  - Matrix Multiplication: "matrix-multiplication.md"
+  - Linear Regression: "linear-regression.md"
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - footnotes
+  - admonition
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.arithmatex:
+      generic: true

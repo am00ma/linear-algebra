@@ -6,8 +6,8 @@ Notes
 
 $y = mx + c$
 
-$m$ : **slope** _from x-axis_
-$c$ : **intercept** _from y-axis_
+- $m$ : **slope** _from x-axis_
+- $c$ : **intercept** _from y-axis_
 
 TODO: Figure/playground of lines
 
@@ -28,26 +28,23 @@ $y = line(x; m,c)$
 ```python
 import numpy as np
 
+m, c = 1, 0
+x = np.arange(10)
+
 def line(x, m, c):
     return x * m + c
 
-Class Line:
+y = line(x, m, c)
+
+class Line:
     def __init__(m, c):
-        self.m = m
-        self.c = c
+        self.m, self.c = m, c
 
     def forward(self, x):
         return x * self.m + self.c
 
-m, c = 1, 0
-
-x = np.arange(10)
-y = line(x, m, c)
-
 ll = Line(m, c)
-
-x = np.arange(10)
-y = ll(x)
+y  = ll(x)
 ```
 
 ### 3a. Aside: Non-lines
@@ -87,8 +84,8 @@ What are $m$ and $c$?
 
 Given points $P$, $Q$, and constants $a, b, c, d$:
 
-$P := (a, b)$
-$Q := (c, d)$
+- $P := (a, b)$
+- $Q := (c, d)$
 
 Equation: $P = Q$
 
@@ -101,8 +98,8 @@ So, let us introduce some variables:
 
 Given points $P$, $Q$, constants $a, b$ and variables $x, y$:
 
-$P := (a, b)$
-$Q := (x, y)$
+- $P := (a, b)$
+- $Q := (x, y)$
 
 Equation: $P = Q$
 
@@ -119,8 +116,8 @@ Case 1:
 
 Given point $P$, line $Q$, constants $a, b, m$, variables $x, y$:
 
-$P := (a, b)$
-$Q := (m \times x, m \times y)$
+- $P := (a, b)$
+- $Q := (m \times x, m \times y)$
 
 Equation: $P = Q$
 
@@ -129,22 +126,16 @@ Equation: $P = Q$
 - How many solutions exist?
 - What are the solutions?
 
-### 6c. Line and Point
-
-See above :)
-
-Minor point, but the order of equations does not impact the solution.
-
-### 6d. Line and Line
+### 6c. Line and Line
 
 This is the most interesting case.
 
 Case 1:
 
-Given point $P$, line $Q$, constant $m$, variables $x, y$:
+Given line $P$, line $Q$, constant $m$, variables $x, y$:
 
-$P := (x, y)$
-$Q := (m \times x, y)$
+- $P := (x, y)$
+- $Q := (m \times x, y)$
 
 Equation: $P = Q$
 
@@ -155,10 +146,10 @@ Equation: $P = Q$
 
 Case 2:
 
-Given point $P$, line $Q$, constants $m, n$, variables $x, y$:
+Given line $P$, line $Q$, constants $m, n$, variables $x, y$:
 
-$P := (n \times x, y)$
-$Q := (m \times x, y)$
+- $P := (n \times x, y)$
+- $Q := (m \times x, y)$
 
 Equation: $P = Q$
 
@@ -169,10 +160,10 @@ Equation: $P = Q$
 
 Case 3:
 
-Given point $P$, line $Q$, constants $m, n$, variables $x, y$:
+Given line $P$, line $Q$, constants $m, n$, variables $x, y$:
 
-$P := (n \times x, y)$
-$Q := (m \times x, y)$
+- $P := (n \times x, y)$
+- $Q := (m \times x, y)$
 
 Equation: $P = Q$
 
@@ -183,10 +174,10 @@ Equation: $P = Q$
 
 Case 4: $c = 1$
 
-Given point $P$, line $Q$, constants $m, n$, variables $x, y$:
+Given line $P$, line $Q$, constants $m, n$, variables $x, y$:
 
-$P := (m \times x + c, y)$
-$Q := (m \times x, y)$
+- $P := (m \times x + c, y)$
+- $Q := (m \times x, y)$
 
 Equation: $P = Q$
 
@@ -197,20 +188,23 @@ Equation: $P = Q$
 
 ## 7. Taking to the other side
 
-$y = m \times x + c$
-$y - c = m \times x$
-$\frac{y - c}{m} = x$
+- $y = m \times x + c$
+- $y - c = m \times x$
+- $\frac{y - c}{m} = x$
 
-- What are we doing here?
+What is happening here, in terms of our tables?
+
+- What tables are we talking about?
 - What about geometrically?
-- So, what is the meaning of
-
-$y = f(x) = 0$
+- So, what is the meaning of $y = f(x) = 0$ for some $f$?
 
 ## 8. Solutions to inequalities
 
 - Above or below?
 - Left or right?
 
-$y = m \times x + c$
-$y <> m \times x + c$
+Equality vs Inequality
+
+- $y < m \times x + c$
+- $y = m \times x + c$
+- $y > m \times x + c$

@@ -4,7 +4,14 @@
 - How did they learn addition and multiplication?
 - Apples, Bananas and Oranges
 
-We shall do the same for the basic matrix operations.
+We will learn matrix multiplication the same way.
+
+Now, I am quite sure you were told by your teachers that you cannot compare apples and bananas.
+
+Why is this the case? In 'scientific' terms, the 'units' do not match.
+But if we cannot compare apples and bananas, how about comparing 'unit's of apples and bananas?
+
+![apples and bananas](./images/apples-bananas.svg)
 
 ## Why do we need vectors?
 

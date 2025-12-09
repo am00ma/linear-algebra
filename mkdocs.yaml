@@ -22,8 +22,9 @@ theme:
 nav:
   - Home: "index.md"
   - Linear Albegra: "linear-algebra.md"
-  - Matrix Multiplication: "matrix-multiplication.md"
   - Linear Regression: "linear-regression.md"
+  - Matrix Multiplication: "matrix-multiplication.md"
+  - Back Propogation: "back-propogation.md"
 
 markdown_extensions:
   - abbr
